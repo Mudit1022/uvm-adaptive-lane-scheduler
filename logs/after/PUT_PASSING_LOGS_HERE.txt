@@ -1,0 +1,1 @@
+Save the passing simulation logs from the fixed RTL here, e.g. smoke_after.txt, rand_after.txt, backpressure_after.txt, slow_lane_after.txt
